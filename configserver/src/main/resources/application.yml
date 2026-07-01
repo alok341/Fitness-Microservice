@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: ConfigServer
+
+  profiles:
+    active: native
+
+  cloud:
+    config:
+      server:
+        native:
+          searchLocations: classpath:/Config
+
+server:
+  port: 8888
